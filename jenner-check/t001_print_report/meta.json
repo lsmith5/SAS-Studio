@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_print_report",
+  "source_file": "Print Report.sas",
+  "source_blob_sha": "498e97cbbace5fe55d51c7a5875cab6b403a7099",
+  "source_commit": "2f9487b213d0bdd79e28aefceeff8fdb4fc5ad10",
+  "notes": "Byte-identical copy of the repo's only script (PROC PRINT on sashelp.cars, a Jenner built-in dataset); no substitution needed, only options obs=100 added in autoexec.sas to cap the captured listing."
+}
